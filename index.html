@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Script Obfuscator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Advanced Script Obfuscator</h1>
+            <p class="subtitle">Ubah kode script menjadi bentuk terobfuskasi tanpa mengubah fungsionalitasnya</p>
+            <p class="author">Dibuat oleh <a href="https://github.com/KaisarYetiandi" target="_blank">KaisarYetiandi</a></p>
+        </header>
+        
+        <div class="main-content">
+            <div class="input-section">
+                <h2><i class="fas fa-code"></i> Input Script</h2>
+                <div class="form-group">
+                    <label for="scriptType">Jenis Script:</label>
+                    <select id="scriptType">
+                        <option value="batch">Batch File (.bat)</option>
+                        <option value="jscript">JScript/WSH (.js)</option>
+                        <option value="vbscript">VBScript (.vbs)</option>
+                        <option value="powershell">PowerShell (.ps1)</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="obfuscationLevel">Tingkat Obfuscation:</label>
+                    <div class="radio-group">
+                        <div class="radio-item">
+                            <input type="radio" id="low" name="level" value="low" checked>
+                            <label for="low">Rendah</label>
+                        </div>
+                        <div class="radio-item">
+                            <input type="radio" id="medium" name="level" value="medium">
+                            <label for="medium">Sedang</label>
+                        </div>
+                        <div class="radio-item">
+                            <input type="radio" id="high" name="level" value="high">
+                            <label for="high">Tinggi</label>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="inputCode">Kode Script:</label>
+                    <textarea id="inputCode" placeholder="Tempel kode script Anda di sini..."></textarea>
+                </div>
+                
+                <div class="actions">
+                    <button id="obfuscateBtn" class="btn">Obfuscate</button>
+                </div>
+            </div>
+            
+            <div class="output-section">
+                <h2><i class="fas fa-lock"></i> Output Obfuscated</h2>
+                <div class="form-group output-area">
+                    <label for="outputCode">Kode Hasil Obfuscation:</label>
+                    <textarea id="outputCode" readonly></textarea>
+                    <div class="copy-icon" id="copyBtn" title="Salin ke clipboard">
+                        <i class="fas fa-copy"></i>
+                    </div>
+                </div>
+                
+                <button id="copyButton" class="btn btn-copy">Salin ke Clipboard</button>
+            </div>
+        </div>
+    </div>
+    
+    <div class="notification" id="notification">Teks berhasil disalin!</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
